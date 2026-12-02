@@ -26,16 +26,35 @@ void shift_left() {
     (void)shifted;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int swift_grove();
-extern "C" void cedar_thicket();
-extern "C" void lunar_canyon();
+extern "C" void placid_haven();
+extern "C" void brisk_ripple();
+extern "C" void ivory_orbit();
 
 int main() {
     factorial_sum();
     double_value();
     midpoint_value();
     shift_left();
-    cedar_thicket();
-    lunar_canyon();
+    triangular_number();
+    gcd_triple();
+    placid_haven();
+    brisk_ripple();
+    ivory_orbit();
     return swift_grove();
 }
