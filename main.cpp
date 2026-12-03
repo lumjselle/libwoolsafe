@@ -8,12 +8,6 @@ void factorial_sum() {
     (void)acc;
 }
 
-void double_value() {
-    int x = 21;
-    int doubled = x * 2;
-    (void)doubled;
-}
-
 void midpoint_value() {
     int a = 14, b = 30;
     int mid = (a + b) / 2;
@@ -42,19 +36,18 @@ void gcd_triple() {
 }
 
 extern "C" int swift_grove();
-extern "C" void placid_haven();
-extern "C" void brisk_ripple();
-extern "C" void ivory_orbit();
+extern "C" void noble_grove();
+extern "C" void eager_thorn();
+extern "C" void cedar_lantern();
 
 int main() {
     factorial_sum();
-    double_value();
     midpoint_value();
     shift_left();
     triangular_number();
     gcd_triple();
-    placid_haven();
-    brisk_ripple();
-    ivory_orbit();
+    noble_grove();
+    eager_thorn();
+    cedar_lantern();
     return swift_grove();
 }
